@@ -1,0 +1,5 @@
+# Instale em ambiente Python 3.10+ autorizado pela TI.
+# Para processamento estrutural de DOCX/PDF. O projeto continua funcionando
+# com o leitor legado para DOCX se Docling estiver ausente.
+docling>=2.0,<3.0
+python-docx>=1.1
